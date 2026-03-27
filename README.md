@@ -1,6 +1,7 @@
 # Little Lemon Table Booking System 🍋
 
-<img width="1728" height="949" alt="Screenshot 2026-03-28 at 12 51 03 am" src="https://github.com/user-attachments/assets/bf66dc02-10f1-4b25-9a41-6969365c0053" />
+<img width="1728" height="995" alt="Screenshot 2026-03-28 at 12 46 48 am" src="https://github.com/user-attachments/assets/db01ce5e-3db7-4ab9-a6db-dd043a625ceb" />
+
 
 This project was developed for the **Meta Front-End Developer Capstone**. It is a React application for the Little Lemon restaurant that allows users to book tables with real-time validation and a custom UI.
 
