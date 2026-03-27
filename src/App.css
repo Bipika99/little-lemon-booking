@@ -1,38 +1,108 @@
+/* Main Page Background */
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  font-family: "Arial", sans-serif;
+  background-color: #ffffff;
   min-height: 100vh;
+  margin: 0;
+}
+
+/* Header Section */
+.form-header {
+  background-color: #495e57;
+  color: #f4ce14;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 0 0 40px 40px;
+  margin-bottom: 40px;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-size: 34px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.form-header p {
+  color: white;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Container for the Form */
+.booking-container {
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* The Form Itself */
+.booking-form {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  width: 100%;
+  max-width: 500px;
+  gap: 25px;
+  background-color: #fff;
+  padding: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Label Styling */
+.booking-form label {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+/* Input and Select Styling */
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  margin-top: 5px;
+}
+
+/* The Yellow "Confirm" Button */
+.btn-confirm {
+  background-color: #f4ce14;
+  color: #495e57;
+  border: none;
+  padding: 18px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.btn-confirm:hover {
+  background-color: #e2bd12;
+  transform: translateY(-2px);
+}
+
+/* This style only applies when the button is disabled */
+.btn-confirm:disabled {
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+  transform: none;
+  opacity: 0.6;
+}
+
+/* DESKTOP SPECIFIC RULES */
+@media (min-width: 768px) {
+  .booking-form {
+    border: 1px solid #eee;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    padding: 40px;
   }
 }
